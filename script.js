@@ -9,7 +9,7 @@ class Animal {
 		return this.species;
 	}
 
-	function makesound(){
+	makesound(){
 		console.log(`The ${this.species} make a sound`);
 	}
 }
@@ -20,7 +20,7 @@ class Cat extends Animal {
 		super(species);
 	}
 
-	function purr(){
+	purr(){
 		console.log("purr");
 	}
 }
@@ -30,7 +30,7 @@ class Dog extends Animal {
 		super(species);
 	}
 
-	function bark(){
+	bark(){
 		console.log("woof");
 	}
 }
