@@ -1,7 +1,6 @@
 //complete this code
-class Animal {}
 
-class Dog extends Animal {
+class Animal {
 	constructor(species){
 		this.species=species;
 	}
