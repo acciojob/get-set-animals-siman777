@@ -9,7 +9,7 @@ class Animal {
 		return this.species;
 	}
 
-	makesound(){
+	makeSound(){
 		console.log(`The ${this.species} make a sound`);
 	}
 }
